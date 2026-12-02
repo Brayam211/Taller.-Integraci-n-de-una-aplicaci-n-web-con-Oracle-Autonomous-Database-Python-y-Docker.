@@ -184,6 +184,7 @@ ecored-oracle/
 ├── .gitignore
 └── .dockerignore
 ```
+<img width="893" height="217" alt="image" src="https://github.com/user-attachments/assets/532a9799-07d0-4165-9018-2262041cbdff" />
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
